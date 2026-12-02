@@ -1,9 +1,9 @@
 {
   "repository": "Wei-Shaw/sub2api",
-  "ref": "v0.2.26",
-  "revision": "9494105c7e350937a61bd78b3f913a5a10867f58",
-  "commit_date": "2026-11-28T08:14:12Z",
-  "source_sha256": "d233c85ede5f5ffc584ce1e3e51d7bc9ef3c8f41834503373cc14004044fd3d0",
+  "ref": "v0.2.27",
+  "revision": "4f41f253f4422753ce7ba16f7ad7ab5d0bdf05e5",
+  "commit_date": "2026-12-02T08:28:35Z",
+  "source_sha256": "54e3ab1875535892156eb7d470dd31e9ddc101c5a5d66692e4190b736e55621b",
   "patch_revision": 2,
   "base_path": "runtime:APP_BASE_PATH",
   "pnpm_version": "9.15.9",
